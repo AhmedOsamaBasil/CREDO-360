@@ -203,6 +203,12 @@ jobs:
       - name: Test source-bound descriptive LaTeX exports
         if: hashFiles('contract_evidence/test_latex_tables.py') != ''
         run: python -m unittest contract_evidence.test_latex_tables -v
+      - name: Verify elementary comparators and management diagnosis on existing data
+        if: hashFiles('management_audit/results/exposed_v1/metadata.json') != ''
+        run: |
+          python -m unittest management_audit.test_core management_audit.test_artifact management_audit.test_present -v
+          python -m management_audit.build --verify
+          python -m management_audit.present --verify
       - name: Reproduce fixed Wu playback schedule when published
         if: hashFiles('wu_playback/results/plan_v1/metadata.json') != ''
         run: python -m wu_playback.build --verify

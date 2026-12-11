@@ -1,5 +1,14 @@
 # CREDO-360
 
+The [existing-data management audit](management_audit/README.md) compares the
+coupled recovery bound with elementary independent-parent bounds. A local
+deadline screen reproduces all 452 no-universal-promise classifications;
+the coupled bound is numerically tighter on one of ten clips. A separate
+management case distinguishes 328 strongly impossible fixed targets from
+124 further unsupported universal promises, without denying base streaming
+or using hindsight in the decision. This is post hoc diagnosis, not a new
+measurement, contract, successful admission service or controller claim.
+
 The [completed Wu playback campaign](wu_playback/RESULTS.md) retains all 366
 scheduled sessions without retries. All event audits pass, and all 360 main
 observations have exactly zero measured-minus-ideal original-parent recovery
