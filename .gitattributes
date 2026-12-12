@@ -150,3 +150,7 @@ wu_alignment/results/** -text whitespace=cr-at-eol
 wu_underwriting/*.py text eol=lf
 wu_underwriting/*.md text eol=lf
 wu_underwriting/results/** -text whitespace=cr-at-eol
+wu_certified/*.py text eol=lf
+wu_certified/*.cjs text eol=lf
+wu_certified/*.md text eol=lf
+wu_certified/results/** -text whitespace=cr-at-eol
