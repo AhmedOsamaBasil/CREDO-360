@@ -144,3 +144,6 @@ contract_evidence/results/** -text whitespace=cr-at-eol
 management_audit/*.py text eol=lf
 management_audit/*.md text eol=lf
 management_audit/results/** -text whitespace=cr-at-eol
+wu_alignment/*.py text eol=lf
+wu_alignment/*.md text eol=lf
+wu_alignment/results/** -text whitespace=cr-at-eol
