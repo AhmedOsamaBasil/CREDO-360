@@ -1,5 +1,11 @@
 # CREDO-360
 
+A [separate counterfactual grid](wu_underwriting/GRID_RESULTS.md) varies
+only the two completed recipient rungs. One of nine patterns supports
+conditional admissions (98, including 96 on two clips); the original severe
+event still supports none. These are conditional model witnesses under both
+reference clocks, not new browser measurements or deployment evidence.
+
 The [fixed-service capacity audit](wu_underwriting/README.md) brackets
 how much existing debt can be guaranteed at each excess-byte reservation.
 Six of ten clips have positive capacity, below every original episode's

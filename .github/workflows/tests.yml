@@ -222,6 +222,12 @@ jobs:
           python -m wu_underwriting.build --verify
           python -m wu_underwriting.diagnosis --verify
           python -m wu_underwriting.reduction --verify
+      - name: Verify counterfactual history grid separately from the primary event
+        if: hashFiles('wu_underwriting/results/grid_checks_v1/validation.json') != ''
+        run: |
+          python -m unittest wu_underwriting.test_event_grid wu_underwriting.test_grid_results -v
+          python -m wu_underwriting.event_grid --verify
+          python -m wu_underwriting.validate_grid --verify
       - name: Reproduce fixed Wu playback schedule when published
         if: hashFiles('wu_playback/results/plan_v1/metadata.json') != ''
         run: python -m wu_playback.build --verify
