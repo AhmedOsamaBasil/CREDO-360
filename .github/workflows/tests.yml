@@ -212,8 +212,9 @@ jobs:
       - name: Verify paired temporal-reference sensitivity on saved inputs
         if: hashFiles('wu_alignment/results/sensitivity_v1/analysis/evidence.json') != ''
         run: |
-          python -m unittest wu_alignment.test_measure wu_alignment.test_analysis -v
+          python -m unittest wu_alignment.test_measure wu_alignment.test_analysis wu_alignment.test_results -v
           python -m wu_alignment.analysis --verify
+          python -m wu_alignment.present --verify
       - name: Reproduce fixed Wu playback schedule when published
         if: hashFiles('wu_playback/results/plan_v1/metadata.json') != ''
         run: python -m wu_playback.build --verify

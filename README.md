@@ -1,5 +1,12 @@
 # CREDO-360
 
+The [temporal-reference sensitivity](wu_alignment/README.md) pairs the
+original results below with an aligned reference on the same media. The
+deadline-screen exclusions (452), known-trace opportunities (50) and certified
+admissions (zero) are unchanged. Strong rejections change from 328 to 331,
+cap-only exclusions from 440 to 452 and protected parent playback successes
+from 36 to 48. This is not an independent campaign or a replacement baseline.
+
 The [existing-data management audit](management_audit/README.md) compares the
 coupled recovery bound with elementary independent-parent bounds. A local
 deadline screen reproduces all 452 no-universal-promise classifications;
