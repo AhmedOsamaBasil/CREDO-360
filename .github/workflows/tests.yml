@@ -209,6 +209,11 @@ jobs:
           python -m unittest management_audit.test_core management_audit.test_artifact management_audit.test_present -v
           python -m management_audit.build --verify
           python -m management_audit.present --verify
+      - name: Verify paired temporal-reference sensitivity on saved inputs
+        if: hashFiles('wu_alignment/results/sensitivity_v1/analysis/evidence.json') != ''
+        run: |
+          python -m unittest wu_alignment.test_measure wu_alignment.test_analysis -v
+          python -m wu_alignment.analysis --verify
       - name: Reproduce fixed Wu playback schedule when published
         if: hashFiles('wu_playback/results/plan_v1/metadata.json') != ''
         run: python -m wu_playback.build --verify
