@@ -154,3 +154,6 @@ wu_certified/*.py text eol=lf
 wu_certified/*.cjs text eol=lf
 wu_certified/*.md text eol=lf
 wu_certified/results/** -text whitespace=cr-at-eol
+wu_assurance/*.py text eol=lf
+wu_assurance/*.md text eol=lf
+wu_assurance/results/** -text

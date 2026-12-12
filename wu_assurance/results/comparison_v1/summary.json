@@ -1,0 +1,124 @@
+{
+  "base": "ed7b5d4337146f20b42ecd3f85ead7ae6688e1dd",
+  "decisions": {
+    "by_clip": [
+      [
+        "e1v01",
+        1784262,
+        1784262,
+        2
+      ],
+      [
+        "e2v03",
+        933981,
+        923757,
+        48
+      ],
+      [
+        "e2v07",
+        1372394,
+        630670,
+        7
+      ],
+      [
+        "e2v07",
+        1372394,
+        1372394,
+        41
+      ]
+    ],
+    "difference": 5682820,
+    "fraction": "109285/2197587",
+    "history12": {
+      "no_offer": 235,
+      "repair": 43,
+      "same": 55,
+      "withhold": 119
+    },
+    "matches": 4068,
+    "premium": 32598180,
+    "repairs": [
+      [
+        "e1v01",
+        690514,
+        1784262,
+        2
+      ],
+      [
+        "e2v07",
+        630670,
+        1372394,
+        41
+      ]
+    ],
+    "total_fixed": 114274524,
+    "total_minimum": 108591704
+  },
+  "identical_ledgers": 96,
+  "inputs": {
+    "wu_certified/results/measured_v1/manifest.json": "17142d7933f9c74e148be289e110911441be14c0c306cb8072669aaade2c3a11",
+    "wu_certified/results/plan_v1/cases.json.gz": "ec5dae191554eaba443bbed0c3f16659aa206be5dc63232b83aa1f1bc3aa2061",
+    "wu_underwriting/results/capacity_v1/capacity.json": "d2ee6c30771167115c57d0a91b3f3ec1632c46eca3185c87d4498387590caa75",
+    "wu_underwriting/results/event_grid_v1/grid.json.gz": "c86a080c7a2951403aeedc5e094393ba5b3b2c9d9ae78e06f93cb914d9c1ba75"
+  },
+  "method": "5bdda6d54c32c8c472d1bd1e91779ed0a321c1722e56e70365c10da8b2843c90",
+  "peer_at_reference": 98,
+  "timing": {
+    "intervals": {
+      "end_slack": {
+        "max_ms": "36160749999979/18750000000",
+        "min_ms": "630109999998323/1500000000000",
+        "n": 784,
+        "positive": 784
+      },
+      "local_residual": {
+        "max_ms": "119890000001677/1500000000000",
+        "min_ms": "11400000000373/1000000000000",
+        "n": 784,
+        "positive": 784
+      },
+      "ready_vs_nominal": {
+        "max_ms": "14385999999889/300000000000",
+        "min_ms": "847999999888241291/300000000000000000",
+        "n": 784,
+        "positive": 784
+      },
+      "receipt_after_pair": {
+        "max_ms": "7030000000447/300000000000",
+        "min_ms": "2500000001677/1500000000000",
+        "n": 784,
+        "positive": 784
+      },
+      "receipt_after_request": {
+        "max_ms": "7030000000447/300000000000",
+        "min_ms": "2500000001677/1500000000000",
+        "n": 784,
+        "positive": 784
+      },
+      "receipt_vs_nominal": {
+        "max_ms": "14326000000111/300000000000",
+        "min_ms": "667999999999991291/300000000000000000",
+        "n": 784,
+        "positive": 784
+      },
+      "release_lag": {
+        "max_ms": "3150000000000047097/100000000000000000",
+        "min_ms": "0",
+        "n": 392,
+        "positive": 294
+      }
+    },
+    "later_parent": 43,
+    "latest_s": {
+      "geometric_s": "7717860000000149/200000000000000",
+      "model_s": "58537/1500",
+      "trace_s": "2792439999999851/100000000000000"
+    },
+    "margins_s": {
+      "geometric_s": "282139999999851/200000000000000",
+      "model_s": "1463/1500",
+      "trace_s": "1207560000000149/100000000000000"
+    },
+    "n": 98
+  }
+}

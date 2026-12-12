@@ -20,6 +20,12 @@ jobs:
           python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
       - name: Replay and calibration tests
         run: python -m pytest testbed/tests -q
+      - name: Check targeted playback and assurance against saved logs only
+        run: |
+          python -m pytest -q wu_certified wu_assurance
+          python -m wu_certified.release --verify
+          python -m wu_certified.present --verify
+          python -m wu_assurance.build --verify
       - name: Portable-model tests
         run: python live_testbed/test_portable.py
       - name: Objective recovery, timing and regression tests

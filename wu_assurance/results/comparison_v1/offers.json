@@ -1,0 +1,1521 @@
+[
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:15:16",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:16:17",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:17:18",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:18:19",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "repair",
+    "key": "e1v01:19:20",
+    "minimum": 1784262,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:20:21",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:21:22",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:22:24",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:24:25",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:25:26",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:26:27",
+    "minimum": null,
+    "recorded": false
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:27:28",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:28:30",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:30:36",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:36:37",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:37:39",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:39:40",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:40:41",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:41:42",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "repair",
+    "key": "e1v01:42:43",
+    "minimum": 1784262,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:43:44",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:44:45",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:45:46",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:46:47",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:47:48",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:48:9",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 690514,
+    "group": "withhold",
+    "key": "e1v01:9:15",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:1:10",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:10:11",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:11:12",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:12:13",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:13:14",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:14:15",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:15:16",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:16:17",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:17:18",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:18:19",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:19:2",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:2:20",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:20:21",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:21:22",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:22:23",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:23:24",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:24:25",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:25:26",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:26:27",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:27:28",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:28:29",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:29:3",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:3:31",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:31:32",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:32:33",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:33:34",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:34:35",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:35:36",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:36:37",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:37:38",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:38:39",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:39:4",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:4:40",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:40:41",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:41:42",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:42:43",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:43:44",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:44:45",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:45:46",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:46:47",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:47:48",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:48:5",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:5:6",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:6:7",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:7:8",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:8:9",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 405491,
+    "group": "withhold",
+    "key": "e1v03:9:1",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 954832,
+    "group": "withhold",
+    "key": "e1v04:21:22",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:1:10",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:10:11",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:11:12",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:12:13",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:13:14",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:14:15",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:15:16",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:16:17",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:17:18",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:18:19",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:19:2",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:2:20",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:20:21",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:21:22",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:22:23",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:23:25",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:25:26",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:26:27",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:27:28",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:28:29",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:29:3",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:3:30",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:30:31",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:31:32",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:32:33",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:33:34",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:34:35",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:35:36",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:36:37",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:37:38",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:38:39",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:39:4",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:4:40",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:40:41",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:41:42",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:42:43",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:43:44",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:44:45",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:45:46",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:46:47",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:47:48",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:48:6",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:6:7",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:7:8",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:8:9",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 823284,
+    "group": "withhold",
+    "key": "e2v01:9:1",
+    "minimum": null,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:1:10",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:10:11",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:11:12",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:12:13",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:13:14",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:14:15",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:15:16",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:16:17",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:17:18",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:18:19",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:19:2",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:2:20",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:20:21",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:21:22",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:22:23",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:23:24",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:24:25",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:25:26",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:26:27",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:27:28",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:28:29",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:29:3",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:3:30",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:30:31",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:31:32",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:32:33",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:33:34",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:34:35",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:35:36",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:36:37",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:37:38",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:38:39",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:39:4",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:4:40",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:40:41",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:41:42",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:42:43",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:43:44",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:44:45",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:45:46",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:46:47",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:47:48",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:48:5",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:5:6",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:6:7",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:7:8",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:8:9",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 923757,
+    "group": "same",
+    "key": "e2v03:9:1",
+    "minimum": 923757,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:1:10",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:10:11",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:11:12",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:12:13",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:13:14",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:14:15",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:15:16",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:16:17",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:17:18",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:18:19",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:19:2",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:2:20",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:20:21",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "same",
+    "key": "e2v07:21:22",
+    "minimum": 630670,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:22:23",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:23:24",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:24:25",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:25:26",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "same",
+    "key": "e2v07:26:27",
+    "minimum": 630670,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:27:28",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:28:29",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:29:3",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:3:30",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "same",
+    "key": "e2v07:30:31",
+    "minimum": 630670,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:31:32",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:32:33",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:33:34",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:34:35",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:35:36",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:36:37",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:37:38",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:38:39",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:39:4",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "same",
+    "key": "e2v07:4:40",
+    "minimum": 630670,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:40:41",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:41:42",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:42:43",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:43:44",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:44:45",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:45:46",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:46:47",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:47:48",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "same",
+    "key": "e2v07:48:5",
+    "minimum": 630670,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:5:6",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "same",
+    "key": "e2v07:6:7",
+    "minimum": 630670,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "same",
+    "key": "e2v07:7:8",
+    "minimum": 630670,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:8:9",
+    "minimum": 1372394,
+    "recorded": true
+  },
+  {
+    "forecast": 630670,
+    "group": "repair",
+    "key": "e2v07:9:1",
+    "minimum": 1372394,
+    "recorded": true
+  }
+]

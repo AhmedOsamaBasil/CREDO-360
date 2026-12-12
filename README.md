@@ -1,5 +1,11 @@
 # CREDO-360
 
+The [offer, cost and timing comparison](wu_assurance/README.md) separates
+forecast offers that can be guaranteed as proposed, those needing a different
+schedule and those no allowed policy can guarantee. It uses the [98 targeted
+playback sessions](wu_certified/README.md) to distinguish browser receipt
+times from playback deadlines. This is a post hoc analysis of saved evidence.
+
 A [separate counterfactual grid](wu_underwriting/GRID_RESULTS.md) varies
 only the two completed recipient rungs. One of nine patterns supports
 conditional admissions (98, including 96 on two clips); the original severe
