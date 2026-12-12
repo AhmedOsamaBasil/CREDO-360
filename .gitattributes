@@ -147,3 +147,6 @@ management_audit/results/** -text whitespace=cr-at-eol
 wu_alignment/*.py text eol=lf
 wu_alignment/*.md text eol=lf
 wu_alignment/results/** -text whitespace=cr-at-eol
+wu_underwriting/*.py text eol=lf
+wu_underwriting/*.md text eol=lf
+wu_underwriting/results/** -text whitespace=cr-at-eol
