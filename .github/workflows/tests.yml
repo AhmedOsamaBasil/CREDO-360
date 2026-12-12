@@ -215,6 +215,13 @@ jobs:
           python -m unittest wu_alignment.test_measure wu_alignment.test_analysis wu_alignment.test_results -v
           python -m wu_alignment.analysis --verify
           python -m wu_alignment.present --verify
+      - name: Verify fixed-service underwriting curves and exact path matches
+        if: hashFiles('wu_underwriting/results/reduction_v1/reduction.json') != ''
+        run: |
+          python -m unittest wu_underwriting.test_core wu_underwriting.test_results -v
+          python -m wu_underwriting.build --verify
+          python -m wu_underwriting.diagnosis --verify
+          python -m wu_underwriting.reduction --verify
       - name: Reproduce fixed Wu playback schedule when published
         if: hashFiles('wu_playback/results/plan_v1/metadata.json') != ''
         run: python -m wu_playback.build --verify

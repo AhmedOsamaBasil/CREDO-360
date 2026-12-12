@@ -1,5 +1,11 @@
 # CREDO-360
 
+The [fixed-service capacity audit](wu_underwriting/README.md) brackets
+how much existing debt can be guaranteed at each excess-byte reservation.
+Six of ten clips have positive capacity, below every original episode's
+half-debt requirement. These are conditional limits, not admissions or
+measurements of deployment benefit.
+
 The [temporal-reference sensitivity](wu_alignment/README.md) pairs the
 original results below with an aligned reference on the same media. The
 deadline-screen exclusions (452), known-trace opportunities (50) and certified
