@@ -1,30 +1,30 @@
 cff-version: 1.2.0
-message: "If you use CREDO-360, please cite the software and the associated paper."
-title: "CREDO-360: Coverage-Calibrated Viewport-Quality Deprivation Recovery Testbed"
+message: "If you use the CREDO-360 testbed or its experimental results, please cite the associated manuscript and the software revision used."
+title: "CREDO-360: Recovery-Contract Software and Reproducibility Artifact"
 type: software
 authors:
   - family-names: "Al-Mashhadani"
     given-names: "Ahmed Osama Basil"
     orcid: "https://orcid.org/0000-0002-8980-0658"
 repository-code: "https://github.com/AhmedOsamaBasil/CREDO-360"
-url: "https://github.com/AhmedOsamaBasil/CREDO-360"
+url: "https://github.com/AhmedOsamaBasil/CREDO-360/tree/f7a06a2a07a41c2f74178e872c6fa67de143997a"
+commit: "f7a06a2a07a41c2f74178e872c6fa67de143997a"
 license: MIT
-version: 0.2.0
-date-released: 2026-07-30
+date-released: 2026-12-12
 keywords:
   - objective viewport quality
   - 360-degree video
-  - adaptive streaming
-  - fairness
-  - conformal prediction
-  - Mininet
+  - service assurance
+  - admission control
+  - resource reservation
+  - playback deadlines
   - reproducibility
 preferred-citation:
-  type: article
-  title: "CREDO-360: Coverage-Calibrated Viewport-Quality Deprivation Recovery for Fair Multi-User Immersive Streaming"
+  type: unpublished
+  title: "CREDO-360: Auditing Quality-Recovery Contracts in Immersive Streaming"
   authors:
     - family-names: "Al-Mashhadani"
       given-names: "Ahmed Osama Basil"
       orcid: "https://orcid.org/0000-0002-8980-0658"
   year: 2026
-  notes: "Manuscript in preparation; update this record with the DOI and venue after publication."
+  notes: "Unpublished manuscript."
