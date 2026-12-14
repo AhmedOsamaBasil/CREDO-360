@@ -1,17 +1,20 @@
 # CREDO-360
 
-**Open testbed for coverage-calibrated viewport-quality deprivation recovery
-in fair multi-user immersive streaming.**
+CREDO-360 is the testbed for **Auditing Quality-Recovery Guarantees in 360° Video Streaming**.
+The audit asks whether a service can make up for a past loss of video quality
+by a deadline, even if the viewer changes direction.
 
-This repository contains the prototype, CUDA replay experiment, statistical
-analysis, literature-review evidence, exported learned model, and live
-Mininet/DASH integration used by the CREDO-360 paper.
+To reproduce the paper, use the [cited software revision](https://github.com/AhmedOsamaBasil/CREDO-360/tree/f7a06a2a07a41c2f74178e872c6fa67de143997a).
+Start with the [guarantee and playback checks](https://github.com/AhmedOsamaBasil/CREDO-360/tree/f7a06a2a07a41c2f74178e872c6fa67de143997a/wu_assurance).
+See [CITATION.cff](CITATION.cff) for the manuscript and software citations.
 
-> Research status: powered live-emulation and objective multimedia campaigns
-> complete. The manuscript is in preparation. The paper makes controller and
-> objective viewport-quality claims, not new subjective MOS or human-QoE claims.
+## Earlier controller experiments
 
-## Topic
+The original testbed includes a prototype, CUDA replay, statistical analysis,
+an exported model and live Mininet/DASH integration. The experiments below
+describe that earlier controller, not the guarantee audit.
+
+### Original objective
 
 **Coverage-Calibrated Risk and Viewport-Quality Deprivation-Aware Optimization
 for Multi-User 360-Degree Streaming**

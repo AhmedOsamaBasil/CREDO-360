@@ -21,7 +21,7 @@ keywords:
   - reproducibility
 preferred-citation:
   type: unpublished
-  title: "CREDO-360: Auditing Quality-Recovery Contracts in Immersive Streaming"
+  title: "Auditing Quality-Recovery Guarantees in 360° Video Streaming"
   authors:
     - family-names: "Al-Mashhadani"
       given-names: "Ahmed Osama Basil"
